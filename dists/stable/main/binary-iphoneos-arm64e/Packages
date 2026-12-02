@@ -1,3 +1,24 @@
+Package: com.sahinkaa.airbnbdarkmode
+Name: Airbnb Dark Mode
+Version: 1.0
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Priority: optional
+Maintainer: Airbnb Dark Mode
+Depends: firmware (>= 17.0)
+Description: Adds dark mode to the Airbnb app, including the launch screen, listings, messages, hosting calendar and reservation details. Built and tested with Airbnb 26.48. It may also work with earlier versions of the Airbnb app. Requires jailbroken iOS 17.0 or later.
+Author: sahinkaa
+Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.airbnbdarkmode.png
+Homepage: https://github.com/sahinkaa/AirbnbDarkMode
+Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.airbnbdarkmode.html
+SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.airbnbdarkmode.json
+Filename: debs/com.sahinkaa.airbnbdarkmode_1.0_iphoneos-arm64e.deb
+Size: 246478
+MD5sum: 77bf570b23f7e89ec24d671dd0ebc732
+SHA1: 284afedaac005ead56c4e263fe389dae9a303a14
+SHA256: dc0c88af5c4223098a6a0fde90e3ddb78cb7577b91835b56083d50498708e855
+SHA512: 10bb83d55812cc8d9ef9de89c89a2a86e62e52639b295f11b29ac36165abcd070f596a7a91e75e8306336d3edf37fccfcc9e3d585cb90674cec0790f42b349b8
+
 Package: com.sahinkaa.apnhistory
 Name: ApnHistory Remade
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 27.0)

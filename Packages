@@ -1,3 +1,24 @@
+Package: com.sahinkaa.airbnbdarkmode
+Name: Airbnb Dark Mode
+Version: 1.0
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Priority: optional
+Maintainer: Airbnb Dark Mode
+Depends: firmware (>= 17.0)
+Description: Adds dark mode to the Airbnb app, including the launch screen, listings, messages, hosting calendar and reservation details. Built and tested with Airbnb 26.48. It may also work with earlier versions of the Airbnb app. Requires jailbroken iOS 17.0 or later.
+Author: sahinkaa
+Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.airbnbdarkmode.png
+Homepage: https://github.com/sahinkaa/AirbnbDarkMode
+Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.airbnbdarkmode.html
+SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.airbnbdarkmode.json
+Filename: debs/com.sahinkaa.airbnbdarkmode_1.0_iphoneos-arm64e.deb
+Size: 246478
+MD5sum: 77bf570b23f7e89ec24d671dd0ebc732
+SHA1: 284afedaac005ead56c4e263fe389dae9a303a14
+SHA256: dc0c88af5c4223098a6a0fde90e3ddb78cb7577b91835b56083d50498708e855
+SHA512: 10bb83d55812cc8d9ef9de89c89a2a86e62e52639b295f11b29ac36165abcd070f596a7a91e75e8306336d3edf37fccfcc9e3d585cb90674cec0790f42b349b8
+
 Package: com.sahinkaa.apnhistory
 Name: ApnHistory Remade
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 27.0)
@@ -333,6 +354,27 @@ MD5sum: f53eafb39273bdc9062473023baa4f61
 SHA1: d192297d126dac5959bd574399e4ae6b9f707641
 SHA256: c4de4efbe78f9ad5b55d33f95fd19fb5b807024cede9320fb7b7d3ae69a54e9d
 SHA512: 3b94b44f01f78152f3aa354c5a1d6a82ffe30b6ceedb09b1dfeb871164a79cb124b7172da41cf2c3c94f73aa5421e64042a1467f61cafa550c34872a11cb1cb1
+
+Package: com.sahinkaa.airbnbdarkmode
+Name: Airbnb Dark Mode
+Version: 1.0
+Architecture: iphoneos-arm64
+Section: Tweaks
+Priority: optional
+Maintainer: Airbnb Dark Mode
+Depends: firmware (>= 17.0)
+Description: Adds dark mode to the Airbnb app, including the launch screen, listings, messages, hosting calendar and reservation details. Built and tested with Airbnb 26.48. It may also work with earlier versions of the Airbnb app. Requires jailbroken iOS 17.0 or later.
+Author: sahinkaa
+Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.airbnbdarkmode.png
+Homepage: https://github.com/sahinkaa/AirbnbDarkMode
+Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.airbnbdarkmode.html
+SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.airbnbdarkmode.json
+Filename: debs/com.sahinkaa.airbnbdarkmode_1.0_iphoneos-arm64.deb
+Size: 246434
+MD5sum: e765c68413eef09cab4fecaccede9a6c
+SHA1: 688eaec7fb8bc6df9617e30c9a051688e26475e8
+SHA256: d202ecd6ec56cd4747cd009f7674a5dab98a635a1f4e05fd5f7866b05a829762
+SHA512: b13fcf2eb1a720745a752da6c5dc17a48df6cc7d0d39abc779a7a9407d22873f71e80a56a0c60832a0d3763d4ec9a0bca3a2ed90a3206cc765b5c1349802f0d6
 
 Package: com.sahinkaa.apnhistory
 Name: ApnHistory Remade

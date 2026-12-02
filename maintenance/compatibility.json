@@ -397,5 +397,14 @@
       155,
       335
     ]
+  },
+  "AirbnbDarkMode": {
+    "ios": "iOS 17.0 and later",
+    "compatibility": "Requires jailbroken iOS 17.0 or later. Tested on iOS 26.0.1 with RootHide. Airbnb 26.48 requires iOS 18.0 or later. Older Airbnb builds on iOS 17 and the rootless package are untested on device.",
+    "icon": "assets/icons/com.sahinkaa.airbnbdarkmode.png",
+    "detailIcon": "assets/icons/com.sahinkaa.airbnbdarkmode.png",
+    "author": "sahinkaa",
+    "description": "Adds dark mode to the Airbnb app, including the launch screen, listings, messages, hosting calendar and reservation details. Built and tested with Airbnb 26.48. It may also work with earlier versions of the Airbnb app. Requires jailbroken iOS 17.0 or later.",
+    "displayDescription": "Adds dark mode to the Airbnb app, including the launch screen, listings, messages, hosting calendar and reservation details.\n\nBuilt and tested with Airbnb 26.48. It may also work with earlier versions of the Airbnb app."
   }
 }

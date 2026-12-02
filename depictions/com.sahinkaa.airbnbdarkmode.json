@@ -1,0 +1,59 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "Airbnb Dark Mode",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionImageView",
+          "URL": "https://sahinkaa.github.io/assets/icons/com.sahinkaa.airbnbdarkmode.png",
+          "width": 200,
+          "height": 200,
+          "cornerRadius": 0,
+          "alignment": 1
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Adds dark mode to the Airbnb app, including the launch screen, listings, messages, hosting calendar and reservation details.\n\nBuilt and tested with Airbnb 26.48. It may also work with earlier versions of the Airbnb app.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Compatibility"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Requires jailbroken iOS 17.0 or later. Tested on iOS 26.0.1 with RootHide. Airbnb 26.48 requires iOS 18.0 or later. Older Airbnb builds on iOS 17 and the rootless package are untested on device.\n\nRootless and native RootHide. Native RootHide installs directly without Patcher.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "sahinkaa"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "Source and instructions",
+          "action": "https://github.com/sahinkaa/AirbnbDarkMode"
+        },
+        {
+          "class": "DepictionButtonView",
+          "text": "GitHub release",
+          "action": "https://github.com/sahinkaa/AirbnbDarkMode/releases/tag/v1.0"
+        }
+      ]
+    }
+  ]
+}

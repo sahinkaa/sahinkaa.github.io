@@ -1301,5 +1301,31 @@
     },
     "sha256": "6de17950e740d80bc299389c74bffe1165cc89ca52c4db7f3126f6be9f8a971a",
     "control": "Package: com.sahinkaa.apnhistory\nName: ApnHistory Remade\nDepends: mobilesubstrate, firmware (>= 15.0), firmware (<< 27.0)\nArchitecture: iphoneos-arm64e\nDescription: Encrypted local history for app notifications, incoming SMS and calls. Search by app or timeline, copy text or view raw details. Filter what gets logged, protect entries and delete them manually or with automatic cleanup rules. Customize the background and blur. Back up and restore settings and history with password-protected files.\nMaintainer: sahinkaa\nAuthor: m156nrkvv \u2022 sahinkaa\nSection: Utilities\nHomepage: https://github.com/sahinkaa/ApnHistoryRemade\nIcon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.apnhistory.png\nVersion: 1.1.2\nInstalled-Size: 4624\nPre-Depends: rootless-compat(>= 0.9)\nConflicts: com.nrkvv.apnhistory\nReplaces: com.nrkvv.apnhistory\nDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.apnhistory.html\nSileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.apnhistory.json\n"
+  },
+  {
+    "repository": "AirbnbDarkMode",
+    "release": "https://github.com/sahinkaa/AirbnbDarkMode/releases/tag/v1.0",
+    "tag": "v1.0",
+    "asset": {
+      "name": "com.sahinkaa.airbnbdarkmode_1.0_iphoneos-arm64.deb",
+      "browser_download_url": "https://github.com/sahinkaa/AirbnbDarkMode/releases/download/v1.0/com.sahinkaa.airbnbdarkmode_1.0_iphoneos-arm64.deb",
+      "size": 246210,
+      "digest": "sha256:471b51e76fa9092dfc3c23b132d1f5f7a7dd478b7bf6faaba1392d999dc734da"
+    },
+    "sha256": "471b51e76fa9092dfc3c23b132d1f5f7a7dd478b7bf6faaba1392d999dc734da",
+    "control": "Package: com.sahinkaa.airbnbdarkmode\nName: Airbnb Dark Mode\nVersion: 1.0\nArchitecture: iphoneos-arm64\nSection: Tweaks\nPriority: optional\nMaintainer: Airbnb Dark Mode\nDepends: firmware (>= 17.0)\nDescription: Enables dark mode in the Airbnb app.\n"
+  },
+  {
+    "repository": "AirbnbDarkMode",
+    "release": "https://github.com/sahinkaa/AirbnbDarkMode/releases/tag/v1.0",
+    "tag": "v1.0",
+    "asset": {
+      "name": "com.sahinkaa.airbnbdarkmode_1.0_iphoneos-arm64e.deb",
+      "browser_download_url": "https://github.com/sahinkaa/AirbnbDarkMode/releases/download/v1.0/com.sahinkaa.airbnbdarkmode_1.0_iphoneos-arm64e.deb",
+      "size": 246254,
+      "digest": "sha256:e5038e0484133a32a76398e2d8d1b635ecf7ae44c5f33d92b075709a8d7b956b"
+    },
+    "sha256": "e5038e0484133a32a76398e2d8d1b635ecf7ae44c5f33d92b075709a8d7b956b",
+    "control": "Package: com.sahinkaa.airbnbdarkmode\nName: Airbnb Dark Mode\nVersion: 1.0\nArchitecture: iphoneos-arm64e\nSection: Tweaks\nPriority: optional\nMaintainer: Airbnb Dark Mode\nDepends: firmware (>= 17.0)\nDescription: Enables dark mode in the Airbnb app.\n"
   }
 ]
