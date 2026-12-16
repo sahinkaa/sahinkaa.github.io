@@ -88,6 +88,7 @@ def build():
         members=ar_read(raw);old=control_fields(members);f=dict(old);repo=item['repository'];identifier=f['Package'];compat=config[repo]
         assert f['Architecture'] in ARCHES
         # Keep source credits unless this repository has an explicit credit correction.
+        if compat.get('name'):f['Name']=compat['name']
         if compat.get('author'):f['Author']=compat['author']
         # Enrich only descriptions missing iOS information, keeping source compatibility claims.
         if compat.get('description'):f['Description']=compat['description']
@@ -105,7 +106,7 @@ def build():
         assert [(n,d) for n,h,d in members if not n.startswith('control.tar')]==[(n,d) for n,h,d in check if not n.startswith('control.tar')]
         before=tar_members(control_member(members)[2]);after=tar_members(control_member(check)[2])
         assert [(m.name,d,m.mode,m.uid,m.gid,m.linkname) for m,d in before if m.name.lstrip('./')!='control']==[(m.name,d,m.mode,m.uid,m.gid,m.linkname) for m,d in after if m.name.lstrip('./')!='control']
-        assert all(f[k]==old[k] for k in old if k not in ['Description','Icon','Homepage','Depiction','SileoDepiction','Author'])
+        assert all(f[k]==old[k] for k in old if k not in ['Name','Description','Icon','Homepage','Depiction','SileoDepiction','Author'])
         (SITE/'debs'/item['asset']['name']).write_bytes(updated)
         stanza=dict(f);stanza.update({'Filename':'debs/'+item['asset']['name'],'Size':str(len(updated)),'MD5sum':digest(updated,'md5'),'SHA1':digest(updated,'sha1'),'SHA256':digest(updated),'SHA512':digest(updated,'sha512')})
         packages.append(stanza)

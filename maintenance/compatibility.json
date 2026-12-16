@@ -420,5 +420,14 @@
         ]
       }
     ]
+  },
+  "WAShareFix": {
+    "name": "WAShareFix",
+    "ios": "iOS 15.0 and later",
+    "compatibility": "Requires jailbroken iOS 15.0 or later. Tested on iOS 26.0.1 with RootHide. The rootless build passed local checks.",
+    "icon": "assets/icons/com.sahinkaa.whatsappsharefix.png",
+    "author": "sahinkaa",
+    "description": "Fixes the WhatsApp share button opening WhatsApp Business when both apps are installed. Requires jailbroken iOS 15.0 or later.",
+    "displayDescription": "Fixes the WhatsApp share button opening WhatsApp Business when both apps are installed."
   }
 }

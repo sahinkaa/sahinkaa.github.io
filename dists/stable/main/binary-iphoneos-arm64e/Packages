@@ -334,6 +334,27 @@ SHA1: f2cff70f2f6ae14d3c55e883c25302f7b33c5866
 SHA256: fee59eba39fada5cada37eec45c478438cce0f07b5e3ddc1d95f0117b4d68e72
 SHA512: 84e19f305077dd83c90ed3215ecfaf59ebc0a07e6379d8806355109a0d60157b457966ff5fb5cee7648ae7e1bd943448eb18e18d6d76ef16815125cf0adf42c6
 
+Package: com.sahinkaa.whatsappsharefix
+Name: WAShareFix
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Priority: optional
+Maintainer: WhatsAppShareFix
+Depends: firmware (>= 15.0)
+Description: Fixes the WhatsApp share button opening WhatsApp Business when both apps are installed. Requires jailbroken iOS 15.0 or later.
+Author: sahinkaa
+Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.whatsappsharefix.png
+Homepage: https://github.com/sahinkaa/WAShareFix
+Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.whatsappsharefix.html
+SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.whatsappsharefix.json
+Filename: debs/washarefix-1.0-roothide.deb
+Size: 16958
+MD5sum: dc42936efe57ba29bbd1b248cc1d9171
+SHA1: bf7fb3b8a6c544a1135b2afbbcfec9a52041448c
+SHA256: d69f738f97c15a76b11eafb0ecacfbfc6e87217d6ba51a6a0e442ce918b5c9c1
+SHA512: 5ef30654dc1444d6972651707bdfdee080d0d201d76b74fefa09e5c3977a3a79d986c799e1a7de5422097098ff0f5c2afb587703b33eeffff64fe0730665ae77
+
 Package: com.sahinkaa.wifirssienabler
 Name: WiFi RSSI Enabler
 Description: Show Wi-Fi RSSI (Received Signal Strength Indicator) in the status bar in place of the Wi-Fi bars. The number is in dBm: -50 is stronger than -70. iOS 16 and later.
