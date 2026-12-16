@@ -405,6 +405,20 @@
     "detailIcon": "assets/icons/com.sahinkaa.airbnbdarkmode.png",
     "author": "sahinkaa",
     "description": "Adds dark mode to the Airbnb app, including the launch screen, listings, messages, hosting calendar and reservation details. Built and tested with Airbnb 26.48. It may also work with earlier versions of the Airbnb app. Requires jailbroken iOS 17.0 or later.",
-    "displayDescription": "Adds dark mode to the Airbnb app, including the launch screen, listings, messages, hosting calendar and reservation details.\n\nBuilt and tested with Airbnb 26.48. It may also work with earlier versions of the Airbnb app."
+    "displayDescription": "Adds dark mode to the Airbnb app, including the launch screen, listings, messages, hosting calendar and reservation details.\n\nBuilt and tested with Airbnb 26.48. It may also work with earlier versions of the Airbnb app.",
+    "changelog": [
+      {
+        "version": "1.0.1",
+        "date": "2026-12-17",
+        "changes": [
+          "Fixed unreadable text in pricing settings and dynamic pricing screens.",
+          "Fixed notification badge text in listing settings.",
+          "Corrected the color of reserved dates when selected in the calendar.",
+          "Fixed send button icons when replying to or editing messages.",
+          "Fixed sender names, timestamps and editing indicators in message overlays.",
+          "Improved color consistency during message interactions and animations."
+        ]
+      }
+    ]
   }
 }

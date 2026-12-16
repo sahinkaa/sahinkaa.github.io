@@ -36,7 +36,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0"
+          "text": "1.0.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -51,7 +51,22 @@
         {
           "class": "DepictionButtonView",
           "text": "GitHub release",
-          "action": "https://github.com/sahinkaa/AirbnbDarkMode/releases/tag/v1.0"
+          "action": "https://github.com/sahinkaa/AirbnbDarkMode/releases/tag/v1.0.1"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Changelog",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "1.0.1 - 2026-12-17"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Fixed unreadable text in pricing settings and dynamic pricing screens.\n- Fixed notification badge text in listing settings.\n- Corrected the color of reserved dates when selected in the calendar.\n- Fixed send button icons when replying to or editing messages.\n- Fixed sender names, timestamps and editing indicators in message overlays.\n- Improved color consistency during message interactions and animations.",
+          "useSpacing": true
         }
       ]
     }

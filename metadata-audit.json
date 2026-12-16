@@ -1176,12 +1176,12 @@
     "repository": "AirbnbDarkMode",
     "package": "com.sahinkaa.airbnbdarkmode",
     "name": "Airbnb Dark Mode",
-    "version": "1.0",
+    "version": "1.0.1",
     "architecture": "iphoneos-arm64",
-    "filename": "com.sahinkaa.airbnbdarkmode_1.0_iphoneos-arm64.deb",
-    "source_release": "https://github.com/sahinkaa/AirbnbDarkMode/releases/tag/v1.0",
-    "original_sha256": "471b51e76fa9092dfc3c23b132d1f5f7a7dd478b7bf6faaba1392d999dc734da",
-    "sha256": "d202ecd6ec56cd4747cd009f7674a5dab98a635a1f4e05fd5f7866b05a829762",
+    "filename": "com.sahinkaa.airbnbdarkmode_1.0.1_iphoneos-arm64.deb",
+    "source_release": "https://github.com/sahinkaa/AirbnbDarkMode/releases/tag/v1.0.1",
+    "original_sha256": "86f3e2472e898e1a1ba7df2c4edd207dd615fb201a851256b38f3356ea7005cc",
+    "sha256": "77a601c6fc407e871e37b6fe5c8ce1d779ba5a8ad1f964c101ce0c33162ccf4f",
     "payload_unchanged": true,
     "maintainer_scripts_unchanged": true,
     "dependencies_unchanged": true,
@@ -1197,18 +1197,32 @@
     "ios": "iOS 17.0 and later",
     "description": "Adds dark mode to the Airbnb app, including the launch screen, listings, messages, hosting calendar and reservation details. Built and tested with Airbnb 26.48. It may also work with earlier versions of the Airbnb app. Requires jailbroken iOS 17.0 or later.",
     "author": "sahinkaa",
-    "icon": "https://sahinkaa.github.io/assets/icons/com.sahinkaa.airbnbdarkmode.png"
+    "icon": "https://sahinkaa.github.io/assets/icons/com.sahinkaa.airbnbdarkmode.png",
+    "changelog": [
+      {
+        "version": "1.0.1",
+        "date": "2026-12-17",
+        "changes": [
+          "Fixed unreadable text in pricing settings and dynamic pricing screens.",
+          "Fixed notification badge text in listing settings.",
+          "Corrected the color of reserved dates when selected in the calendar.",
+          "Fixed send button icons when replying to or editing messages.",
+          "Fixed sender names, timestamps and editing indicators in message overlays.",
+          "Improved color consistency during message interactions and animations."
+        ]
+      }
+    ]
   },
   {
     "repository": "AirbnbDarkMode",
     "package": "com.sahinkaa.airbnbdarkmode",
     "name": "Airbnb Dark Mode",
-    "version": "1.0",
+    "version": "1.0.1",
     "architecture": "iphoneos-arm64e",
-    "filename": "com.sahinkaa.airbnbdarkmode_1.0_iphoneos-arm64e.deb",
-    "source_release": "https://github.com/sahinkaa/AirbnbDarkMode/releases/tag/v1.0",
-    "original_sha256": "e5038e0484133a32a76398e2d8d1b635ecf7ae44c5f33d92b075709a8d7b956b",
-    "sha256": "dc0c88af5c4223098a6a0fde90e3ddb78cb7577b91835b56083d50498708e855",
+    "filename": "com.sahinkaa.airbnbdarkmode_1.0.1_iphoneos-arm64e.deb",
+    "source_release": "https://github.com/sahinkaa/AirbnbDarkMode/releases/tag/v1.0.1",
+    "original_sha256": "0e54051249eaa996cbd0d4ed418b5da108b8e380436ce5ca590899d8424b6bfb",
+    "sha256": "1cb03bf4b10d602a78e2b1a9045e99574471a5df2b0f13bc5ac56f28ab79a64f",
     "payload_unchanged": true,
     "maintainer_scripts_unchanged": true,
     "dependencies_unchanged": true,
@@ -1224,6 +1238,20 @@
     "ios": "iOS 17.0 and later",
     "description": "Adds dark mode to the Airbnb app, including the launch screen, listings, messages, hosting calendar and reservation details. Built and tested with Airbnb 26.48. It may also work with earlier versions of the Airbnb app. Requires jailbroken iOS 17.0 or later.",
     "author": "sahinkaa",
-    "icon": "https://sahinkaa.github.io/assets/icons/com.sahinkaa.airbnbdarkmode.png"
+    "icon": "https://sahinkaa.github.io/assets/icons/com.sahinkaa.airbnbdarkmode.png",
+    "changelog": [
+      {
+        "version": "1.0.1",
+        "date": "2026-12-17",
+        "changes": [
+          "Fixed unreadable text in pricing settings and dynamic pricing screens.",
+          "Fixed notification badge text in listing settings.",
+          "Corrected the color of reserved dates when selected in the calendar.",
+          "Fixed send button icons when replying to or editing messages.",
+          "Fixed sender names, timestamps and editing indicators in message overlays.",
+          "Improved color consistency during message interactions and animations."
+        ]
+      }
+    ]
   }
 ]

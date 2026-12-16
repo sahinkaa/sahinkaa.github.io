@@ -3,12 +3,12 @@
     "repository": "AirbnbDarkMode",
     "package": "com.sahinkaa.airbnbdarkmode",
     "name": "Airbnb Dark Mode",
-    "version": "1.0",
+    "version": "1.0.1",
     "architecture": "iphoneos-arm64",
-    "filename": "com.sahinkaa.airbnbdarkmode_1.0_iphoneos-arm64.deb",
-    "source_release": "https://github.com/sahinkaa/AirbnbDarkMode/releases/tag/v1.0",
-    "original_sha256": "471b51e76fa9092dfc3c23b132d1f5f7a7dd478b7bf6faaba1392d999dc734da",
-    "sha256": "d202ecd6ec56cd4747cd009f7674a5dab98a635a1f4e05fd5f7866b05a829762",
+    "filename": "com.sahinkaa.airbnbdarkmode_1.0.1_iphoneos-arm64.deb",
+    "source_release": "https://github.com/sahinkaa/AirbnbDarkMode/releases/tag/v1.0.1",
+    "original_sha256": "86f3e2472e898e1a1ba7df2c4edd207dd615fb201a851256b38f3356ea7005cc",
+    "sha256": "77a601c6fc407e871e37b6fe5c8ce1d779ba5a8ad1f964c101ce0c33162ccf4f",
     "payload_unchanged": true,
     "maintainer_scripts_unchanged": true,
     "dependencies_unchanged": true,
@@ -32,11 +32,25 @@
     "downloads": [
       {
         "architecture": "iphoneos-arm64",
-        "filename": "com.sahinkaa.airbnbdarkmode_1.0_iphoneos-arm64.deb"
+        "filename": "com.sahinkaa.airbnbdarkmode_1.0.1_iphoneos-arm64.deb"
       },
       {
         "architecture": "iphoneos-arm64e",
-        "filename": "com.sahinkaa.airbnbdarkmode_1.0_iphoneos-arm64e.deb"
+        "filename": "com.sahinkaa.airbnbdarkmode_1.0.1_iphoneos-arm64e.deb"
+      }
+    ],
+    "changelog": [
+      {
+        "version": "1.0.1",
+        "date": "2026-12-17",
+        "changes": [
+          "Fixed unreadable text in pricing settings and dynamic pricing screens.",
+          "Fixed notification badge text in listing settings.",
+          "Corrected the color of reserved dates when selected in the calendar.",
+          "Fixed send button icons when replying to or editing messages.",
+          "Fixed sender names, timestamps and editing indicators in message overlays.",
+          "Improved color consistency during message interactions and animations."
+        ]
       }
     ]
   },

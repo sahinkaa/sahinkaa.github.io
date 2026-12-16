@@ -1,6 +1,6 @@
 Package: com.sahinkaa.airbnbdarkmode
 Name: Airbnb Dark Mode
-Version: 1.0
+Version: 1.0.1
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Priority: optional
@@ -12,12 +12,12 @@ Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.airbnbdarkmode.png
 Homepage: https://github.com/sahinkaa/AirbnbDarkMode
 Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.airbnbdarkmode.html
 SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.airbnbdarkmode.json
-Filename: debs/com.sahinkaa.airbnbdarkmode_1.0_iphoneos-arm64e.deb
-Size: 246478
-MD5sum: 77bf570b23f7e89ec24d671dd0ebc732
-SHA1: 284afedaac005ead56c4e263fe389dae9a303a14
-SHA256: dc0c88af5c4223098a6a0fde90e3ddb78cb7577b91835b56083d50498708e855
-SHA512: 10bb83d55812cc8d9ef9de89c89a2a86e62e52639b295f11b29ac36165abcd070f596a7a91e75e8306336d3edf37fccfcc9e3d585cb90674cec0790f42b349b8
+Filename: debs/com.sahinkaa.airbnbdarkmode_1.0.1_iphoneos-arm64e.deb
+Size: 342090
+MD5sum: e9905f358925f921c49715ef6af90aa1
+SHA1: 15622ddfddc6f07625d22073576b7128d46ad575
+SHA256: 1cb03bf4b10d602a78e2b1a9045e99574471a5df2b0f13bc5ac56f28ab79a64f
+SHA512: 212d68ea47e746416743bee0893225e77e631be8e7aff5c93cea2bc4179c0270df688db85a5492330eb0b1420e658f9fe944d24f8a44dfde7f9b9e9925d11e4e
 
 Package: com.sahinkaa.apnhistory
 Name: ApnHistory Remade
