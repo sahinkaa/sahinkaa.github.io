@@ -809,19 +809,18 @@
   },
   {
     "repository": "WAShareFix",
-    "package": "com.sahinkaa.whatsappsharefix",
+    "package": "com.sahinkaa.washarefix",
     "name": "WAShareFix",
-    "version": "1.0.0",
+    "version": "1.0",
     "architecture": "iphoneos-arm64e",
     "filename": "washarefix-1.0-roothide.deb",
-    "source_release": "https://github.com/sahinkaa/WAShareFix/releases/tag/v1.0.0",
-    "original_sha256": "ec838ead199a9f442114051025fb60ccd1b78602a2be42d443b454368de0cf1b",
-    "sha256": "d69f738f97c15a76b11eafb0ecacfbfc6e87217d6ba51a6a0e442ce918b5c9c1",
+    "source_release": "https://github.com/sahinkaa/WAShareFix/releases/tag/v1.0",
+    "original_sha256": "8d14f289c4a5f0296a8ac43b7a15446575dd0b1ccc760e4e3fdd4f3ee6765ff7",
+    "sha256": "87df5e40c4543495b08f39d5ee106f121307a876e48baa8a8089bd951efc8b56",
     "payload_unchanged": true,
     "maintainer_scripts_unchanged": true,
     "dependencies_unchanged": true,
     "changed_fields": [
-      "Name",
       "Description",
       "Author",
       "Icon",
@@ -833,7 +832,7 @@
     "ios": "iOS 15.0 and later",
     "description": "Fixes the WhatsApp share button opening WhatsApp Business when both apps are installed.",
     "author": "sahinkaa",
-    "icon": "https://sahinkaa.github.io/assets/icons/com.sahinkaa.whatsappsharefix.png",
+    "icon": "https://sahinkaa.github.io/assets/icons/com.sahinkaa.washarefix.png",
     "architectures": [
       "iphoneos-arm64e",
       "iphoneos-arm64"

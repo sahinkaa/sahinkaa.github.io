@@ -334,26 +334,28 @@ SHA1: f2cff70f2f6ae14d3c55e883c25302f7b33c5866
 SHA256: fee59eba39fada5cada37eec45c478438cce0f07b5e3ddc1d95f0117b4d68e72
 SHA512: 84e19f305077dd83c90ed3215ecfaf59ebc0a07e6379d8806355109a0d60157b457966ff5fb5cee7648ae7e1bd943448eb18e18d6d76ef16815125cf0adf42c6
 
-Package: com.sahinkaa.whatsappsharefix
+Package: com.sahinkaa.washarefix
 Name: WAShareFix
-Version: 1.0.0
+Version: 1.0
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Priority: optional
-Maintainer: WhatsAppShareFix
+Maintainer: WAShareFix
 Depends: firmware (>= 15.0)
+Conflicts: com.sahinkaa.whatsappsharefix
+Replaces: com.sahinkaa.whatsappsharefix
 Description: Fixes the WhatsApp share button opening WhatsApp Business when both apps are installed. Requires jailbroken iOS 15.0 or later.
 Author: sahinkaa
-Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.whatsappsharefix.png
+Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.washarefix.png
 Homepage: https://github.com/sahinkaa/WAShareFix
-Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.whatsappsharefix.html
-SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.whatsappsharefix.json
+Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.washarefix.html
+SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.washarefix.json
 Filename: debs/washarefix-1.0-roothide.deb
-Size: 16958
-MD5sum: dc42936efe57ba29bbd1b248cc1d9171
-SHA1: bf7fb3b8a6c544a1135b2afbbcfec9a52041448c
-SHA256: d69f738f97c15a76b11eafb0ecacfbfc6e87217d6ba51a6a0e442ce918b5c9c1
-SHA512: 5ef30654dc1444d6972651707bdfdee080d0d201d76b74fefa09e5c3977a3a79d986c799e1a7de5422097098ff0f5c2afb587703b33eeffff64fe0730665ae77
+Size: 16970
+MD5sum: 5f1cd4a27f3bbf2a189f6de3c7a22e40
+SHA1: 19f3656dc24b7ad586763976209e4280bdaff1bc
+SHA256: 87df5e40c4543495b08f39d5ee106f121307a876e48baa8a8089bd951efc8b56
+SHA512: 0060cd5c7ab91fedc1543c88dc97239c83c6c96d923c4ef35738491d2ca0056e1764d5d0c1fd382482ee7b22bacde08c5601855d243e8122a459f6068afe6deb
 
 Package: com.sahinkaa.wifirssienabler
 Name: WiFi RSSI Enabler
@@ -733,26 +735,28 @@ SHA1: 52bed227af6ff36e79dee0d9d1962eca4eec14d0
 SHA256: 12867e6bcb63c771ec45f3671991dad5782de730a7d85718f2d850d1ac2ec549
 SHA512: ddbf0386aecaa7f452b6e33351d0d191823996bc369b027cf3a1d96b506d507361d61fb476df8374bd8fded28a29f5931d2ae3f6215ff883b3b16159ebddc7aa
 
-Package: com.sahinkaa.whatsappsharefix
+Package: com.sahinkaa.washarefix
 Name: WAShareFix
-Version: 1.0.0
+Version: 1.0
 Architecture: iphoneos-arm64
 Section: Tweaks
 Priority: optional
-Maintainer: WhatsAppShareFix
+Maintainer: WAShareFix
 Depends: firmware (>= 15.0)
+Conflicts: com.sahinkaa.whatsappsharefix
+Replaces: com.sahinkaa.whatsappsharefix
 Description: Fixes the WhatsApp share button opening WhatsApp Business when both apps are installed. Requires jailbroken iOS 15.0 or later.
 Author: sahinkaa
-Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.whatsappsharefix.png
+Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.washarefix.png
 Homepage: https://github.com/sahinkaa/WAShareFix
-Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.whatsappsharefix.html
-SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.whatsappsharefix.json
+Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.washarefix.html
+SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.washarefix.json
 Filename: debs/washarefix-1.0-rootless.deb
-Size: 17060
-MD5sum: acb2fd127fc19a6d7f7353f9bfb8d227
-SHA1: fdd67a89d4fdbf2c95c7e52e3c719262ea7edc0d
-SHA256: 98ed325ad0e8e533b2373df62948716de20735d01f43420755ebdbfb2a31981a
-SHA512: fa98e6df9b12e73de2b0665a12e08c4ce149ddedc4014c4f070042dec689ad07467516f109e8e41339874828707561da11d568d144e5b53dd9ab10457e269460
+Size: 17070
+MD5sum: 56120a72cd3eb5ffaf627754afb17411
+SHA1: 67ed25c030615457ee81e61a2ee705b5b3bb1a25
+SHA256: b14057055645c6fca134422f27b37116b911d180066d4cf13b6ca7b7f26f34df
+SHA512: 525b9ce120fd17c5a94e3a87e5445db59a16e3b5aaf544a3c97456ab650bc33cfc359604a447c100af997acc4497df0245fd61710b00e1163c99b1ed676de646
 
 Package: com.sahinkaa.wifirssienabler
 Name: WiFi RSSI Enabler

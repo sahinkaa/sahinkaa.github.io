@@ -28,7 +28,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.0"
+          "text": "1.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -43,7 +43,7 @@
         {
           "class": "DepictionButtonView",
           "text": "GitHub release",
-          "action": "https://github.com/sahinkaa/WAShareFix/releases/tag/v1.0.0"
+          "action": "https://github.com/sahinkaa/WAShareFix/releases/tag/v1.0"
         }
       ]
     }

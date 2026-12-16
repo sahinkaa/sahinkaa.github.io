@@ -1330,12 +1330,12 @@
   },
   {
     "repository": "WAShareFix",
-    "release": "https://github.com/sahinkaa/WAShareFix/releases/tag/v1.0.0",
-    "tag": "v1.0.0",
+    "release": "https://github.com/sahinkaa/WAShareFix/releases/tag/v1.0",
+    "tag": "v1.0",
     "asset": {
-      "url": "https://api.github.com/repos/sahinkaa/WAShareFix/releases/assets/891952669",
-      "id": 891952669,
-      "node_id": "RA_kwDOWWMnU841Kh4d",
+      "url": "https://api.github.com/repos/sahinkaa/WAShareFix/releases/assets/892021363",
+      "id": 892021363,
+      "node_id": "RA_kwDOWWMnU841Kypz",
       "name": "washarefix-1.0-roothide.deb",
       "label": null,
       "uploader": {
@@ -1361,24 +1361,24 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 16852,
-      "digest": "sha256:ec838ead199a9f442114051025fb60ccd1b78602a2be42d443b454368de0cf1b",
+      "size": 16856,
+      "digest": "sha256:8d14f289c4a5f0296a8ac43b7a15446575dd0b1ccc760e4e3fdd4f3ee6765ff7",
       "download_count": 0,
-      "created_at": "2026-12-16T18:56:02Z",
-      "updated_at": "2026-12-16T18:56:45Z",
-      "browser_download_url": "https://github.com/sahinkaa/WAShareFix/releases/download/v1.0.0/washarefix-1.0-roothide.deb"
+      "created_at": "2026-12-16T19:13:31Z",
+      "updated_at": "2026-12-16T19:13:33Z",
+      "browser_download_url": "https://github.com/sahinkaa/WAShareFix/releases/download/v1.0/washarefix-1.0-roothide.deb"
     },
-    "sha256": "ec838ead199a9f442114051025fb60ccd1b78602a2be42d443b454368de0cf1b",
-    "control": "Package: com.sahinkaa.whatsappsharefix\nName: WhatsAppShareFix\nVersion: 1.0.0\nArchitecture: iphoneos-arm64e\nSection: Tweaks\nPriority: optional\nMaintainer: WhatsAppShareFix\nDepends: firmware (>= 15.0)\nDescription: Fixes ambiguous WhatsApp sharing links that open WhatsApp Business on devices with both apps installed.\n"
+    "sha256": "8d14f289c4a5f0296a8ac43b7a15446575dd0b1ccc760e4e3fdd4f3ee6765ff7",
+    "control": "Package: com.sahinkaa.washarefix\nName: WAShareFix\nVersion: 1.0\nArchitecture: iphoneos-arm64e\nSection: Tweaks\nPriority: optional\nMaintainer: WAShareFix\nDepends: firmware (>= 15.0)\nConflicts: com.sahinkaa.whatsappsharefix\nReplaces: com.sahinkaa.whatsappsharefix\nDescription: Fixes the WhatsApp share button opening WhatsApp Business when both apps are installed.\n"
   },
   {
     "repository": "WAShareFix",
-    "release": "https://github.com/sahinkaa/WAShareFix/releases/tag/v1.0.0",
-    "tag": "v1.0.0",
+    "release": "https://github.com/sahinkaa/WAShareFix/releases/tag/v1.0",
+    "tag": "v1.0",
     "asset": {
-      "url": "https://api.github.com/repos/sahinkaa/WAShareFix/releases/assets/891952740",
-      "id": 891952740,
-      "node_id": "RA_kwDOWWMnU841Kh5k",
+      "url": "https://api.github.com/repos/sahinkaa/WAShareFix/releases/assets/892021490",
+      "id": 892021490,
+      "node_id": "RA_kwDOWWMnU841Kyry",
       "name": "washarefix-1.0-rootless.deb",
       "label": null,
       "uploader": {
@@ -1405,13 +1405,13 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 16956,
-      "digest": "sha256:f240e556ca6e9bdcfdf53ddeff22285d189f5a15c752d66ae559d82d378bdbdd",
+      "digest": "sha256:b3e7b2f7f7e866d1034c38e7c09ab4316d2ddaed7ecebf2fdb636eeb63d0da4e",
       "download_count": 0,
-      "created_at": "2026-12-16T18:56:04Z",
-      "updated_at": "2026-12-16T18:56:45Z",
-      "browser_download_url": "https://github.com/sahinkaa/WAShareFix/releases/download/v1.0.0/washarefix-1.0-rootless.deb"
+      "created_at": "2026-12-16T19:13:33Z",
+      "updated_at": "2026-12-16T19:13:34Z",
+      "browser_download_url": "https://github.com/sahinkaa/WAShareFix/releases/download/v1.0/washarefix-1.0-rootless.deb"
     },
-    "sha256": "f240e556ca6e9bdcfdf53ddeff22285d189f5a15c752d66ae559d82d378bdbdd",
-    "control": "Package: com.sahinkaa.whatsappsharefix\nName: WhatsAppShareFix\nVersion: 1.0.0\nArchitecture: iphoneos-arm64\nSection: Tweaks\nPriority: optional\nMaintainer: WhatsAppShareFix\nDepends: firmware (>= 15.0)\nDescription: Fixes ambiguous WhatsApp sharing links that open WhatsApp Business on devices with both apps installed.\n"
+    "sha256": "b3e7b2f7f7e866d1034c38e7c09ab4316d2ddaed7ecebf2fdb636eeb63d0da4e",
+    "control": "Package: com.sahinkaa.washarefix\nName: WAShareFix\nVersion: 1.0\nArchitecture: iphoneos-arm64\nSection: Tweaks\nPriority: optional\nMaintainer: WAShareFix\nDepends: firmware (>= 15.0)\nConflicts: com.sahinkaa.whatsappsharefix\nReplaces: com.sahinkaa.whatsappsharefix\nDescription: Fixes the WhatsApp share button opening WhatsApp Business when both apps are installed.\n"
   }
 ]

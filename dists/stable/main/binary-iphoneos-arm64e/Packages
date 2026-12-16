@@ -334,26 +334,28 @@ SHA1: f2cff70f2f6ae14d3c55e883c25302f7b33c5866
 SHA256: fee59eba39fada5cada37eec45c478438cce0f07b5e3ddc1d95f0117b4d68e72
 SHA512: 84e19f305077dd83c90ed3215ecfaf59ebc0a07e6379d8806355109a0d60157b457966ff5fb5cee7648ae7e1bd943448eb18e18d6d76ef16815125cf0adf42c6
 
-Package: com.sahinkaa.whatsappsharefix
+Package: com.sahinkaa.washarefix
 Name: WAShareFix
-Version: 1.0.0
+Version: 1.0
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Priority: optional
-Maintainer: WhatsAppShareFix
+Maintainer: WAShareFix
 Depends: firmware (>= 15.0)
+Conflicts: com.sahinkaa.whatsappsharefix
+Replaces: com.sahinkaa.whatsappsharefix
 Description: Fixes the WhatsApp share button opening WhatsApp Business when both apps are installed. Requires jailbroken iOS 15.0 or later.
 Author: sahinkaa
-Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.whatsappsharefix.png
+Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.washarefix.png
 Homepage: https://github.com/sahinkaa/WAShareFix
-Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.whatsappsharefix.html
-SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.whatsappsharefix.json
+Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.washarefix.html
+SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.washarefix.json
 Filename: debs/washarefix-1.0-roothide.deb
-Size: 16958
-MD5sum: dc42936efe57ba29bbd1b248cc1d9171
-SHA1: bf7fb3b8a6c544a1135b2afbbcfec9a52041448c
-SHA256: d69f738f97c15a76b11eafb0ecacfbfc6e87217d6ba51a6a0e442ce918b5c9c1
-SHA512: 5ef30654dc1444d6972651707bdfdee080d0d201d76b74fefa09e5c3977a3a79d986c799e1a7de5422097098ff0f5c2afb587703b33eeffff64fe0730665ae77
+Size: 16970
+MD5sum: 5f1cd4a27f3bbf2a189f6de3c7a22e40
+SHA1: 19f3656dc24b7ad586763976209e4280bdaff1bc
+SHA256: 87df5e40c4543495b08f39d5ee106f121307a876e48baa8a8089bd951efc8b56
+SHA512: 0060cd5c7ab91fedc1543c88dc97239c83c6c96d923c4ef35738491d2ca0056e1764d5d0c1fd382482ee7b22bacde08c5601855d243e8122a459f6068afe6deb
 
 Package: com.sahinkaa.wifirssienabler
 Name: WiFi RSSI Enabler
