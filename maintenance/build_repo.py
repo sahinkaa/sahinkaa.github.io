@@ -94,9 +94,12 @@ def build():
         if compat.get('description'):f['Description']=compat['description']
         elif not re.search(r'\biOS\s*(?:/\s*iPadOS\s*)?\d|\biPadOS\s*\d',f.get('Description',''),re.I):f['Description']=f['Description'].rstrip()+f' {compat["ios"]}.'
         slug=identifier
-        icon=original_icon(members)
-        if icon:(SITE/'assets/icons'/f'{slug}.png').write_bytes(icon)
-        f['Icon']=URL+compat.get('icon', f'assets/icons/{slug}.png' if icon else 'CydiaIcon.png')
+        icon_path=compat.get('icon')
+        if not icon_path:
+            icon=original_icon(members)
+            icon_path=f'assets/icons/{slug}.png' if icon else 'CydiaIcon.png'
+            if icon:(SITE/icon_path).write_bytes(icon)
+        f['Icon']=URL+icon_path
         f['Homepage']=f'https://github.com/sahinkaa/{repo}'
         f['Depiction']=URL+f'depictions/{slug}.html'
         f['SileoDepiction']=URL+f'depictions/{slug}.json'
