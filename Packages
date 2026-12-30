@@ -8,16 +8,16 @@ Maintainer: Airbnb Dark Mode
 Depends: firmware (>= 17.0)
 Description: Adds dark mode to the Airbnb app, including the launch screen, listings, messages, hosting calendar and reservation details. Built and tested with Airbnb 26.48. It may also work with earlier versions of the Airbnb app. Requires jailbroken iOS 17.0 or later.
 Author: sahinkaa
-Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.airbnbdarkmode.png
+Icon: https://sahinkaa.github.io/assets/icons/sileo/com.sahinkaa.airbnbdarkmode.png
 Homepage: https://github.com/sahinkaa/AirbnbDarkMode
 Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.airbnbdarkmode.html
 SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.airbnbdarkmode.json
 Filename: debs/com.sahinkaa.airbnbdarkmode_1.0.1_iphoneos-arm64e.deb
-Size: 342090
-MD5sum: e9905f358925f921c49715ef6af90aa1
-SHA1: 15622ddfddc6f07625d22073576b7128d46ad575
-SHA256: 1cb03bf4b10d602a78e2b1a9045e99574471a5df2b0f13bc5ac56f28ab79a64f
-SHA512: 212d68ea47e746416743bee0893225e77e631be8e7aff5c93cea2bc4179c0270df688db85a5492330eb0b1420e658f9fe944d24f8a44dfde7f9b9e9925d11e4e
+Size: 342094
+MD5sum: ebf07ea47f007b2db417ec1c1b80343a
+SHA1: 32689d495f609560b5b0fc0c9472789b1fa35281
+SHA256: e41c72b349645c81462095777b06e0118687e8bbb1c392cebd368b1c20d55b40
+SHA512: 4057e40c235fb9aa427c62fdb9bc728eaa6ecb860ce5d2ea1168bee6eab36f92ea9fec0e36b740aedc927e56809e0e03afe019c4d4775ea7173eb3f1265562ed
 
 Package: com.sahinkaa.apnhistory
 Name: ApnHistory Remade
@@ -76,16 +76,16 @@ Replaces: net.tateu.askbeforecallingtoo, net.tateu.askbeforecallingtoo11, net.ta
 Architecture: iphoneos-arm64e
 Version: 1.0
 Installed-Size: 268
-Icon: https://sahinkaa.github.io/CydiaIcon.png
+Icon: https://sahinkaa.github.io/assets/icons/sileo/package.png
 Homepage: https://github.com/sahinkaa/AskBeforeCallingToo26
 Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.askbeforecallingtoo26.html
 SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.askbeforecallingtoo26.json
 Filename: debs/com.sahinkaa.askbeforecallingtoo26_1.0_iphoneos-arm64e.deb
-Size: 43056
-MD5sum: f20751bd85687e3d9ec9bf3756d29aea
-SHA1: 77e1304d2d4cdc66b839dc0f025df2b28638a20a
-SHA256: 1d2f7a4fbcfe67e916c8bd57550a3eb0c4b0b03f5824d15d3b3d9f40ddfe4adb
-SHA512: 5c28b2c6316c7c75d0232c927ef55900a0488489741a48c09d95cdc85cfca3ae4165d5797bcd8712a1ca0b2864d5f7366172d26f2516674ee89b6cdea33b2da2
+Size: 43064
+MD5sum: d8bbc3c5a4e1cbeb2a38fca75ea4937a
+SHA1: ba9e0f67aa13d3041e04a7aba361d1c63db03835
+SHA256: fdeb23fd3d2d5cc9955e96431d3c33cb222f556528ef2130bfa07d72a458c24e
+SHA512: 7c8aca70a8bbd9eae0743b6c57619447cae5d87988838f6608d40fb267c608b484b865cf5cdd96bec6a965658bf24aa60bcffe2d6ea411516340bacfd07c701b
 
 Package: com.sahinkaa.blockalphanumericsenders
 Name: Block Alphanumeric Senders
@@ -149,16 +149,16 @@ Conflicts: com.sahinkaa.cleancc26
 Architecture: iphoneos-arm64e
 Version: 1.0.1
 Installed-Size: 404
-Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.ccflex.png
+Icon: https://sahinkaa.github.io/assets/icons/sileo/com.sahinkaa.ccflex.png
 Homepage: https://github.com/sahinkaa/CCFlex
 Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.ccflex.html
 SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.ccflex.json
 Filename: debs/com.sahinkaa.ccflex_1.0.1_iphoneos-arm64e.deb
-Size: 160488
-MD5sum: 356e3006ae792e9676e900e6e846a13e
-SHA1: df16679edcd231d7557fa55bf45c9954c3eaea99
-SHA256: 556d3b4e648458141a14c3d49ce1ffe07b9b168241189f2b8a4541b7407cecd8
-SHA512: 8736854481a34caeb1fa06669cc5cf0cea722f990a791eccf33a0e1bbab3e5fe98a7f5f6fc5eca2da2ecaba0aee1570aa5b0a1eb1ec7a82a1410483098fd93ac
+Size: 160494
+MD5sum: 78aa356033e13dff8085ce8081014653
+SHA1: 690f83ee4e68fc5bd1778b3e89ff72c0b62893de
+SHA256: f52232146a7cdb0e1539a7e93628e1a78196a98b1276179b6f7c768f6f45a759
+SHA512: 4096564e18c74221886006ed489a291d28379cbd7b4aa468c17841439f256a5351293291eabf327800d1240af15fa30706fcf03c3b442f4e5fdf6fb887bcf247
 
 Package: com.sahinkaa.clearcharge
 Name: Clear Charge
@@ -191,16 +191,16 @@ Depends: firmware (>= 15.0), mobilesubstrate
 Architecture: iphoneos-arm64e
 Version: 1.0
 Installed-Size: 216
-Icon: https://sahinkaa.github.io/CydiaIcon.png
+Icon: https://sahinkaa.github.io/assets/icons/sileo/package.png
 Homepage: https://github.com/sahinkaa/iOS6ChargingSound
 Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.ios6chargingsound.html
 SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.ios6chargingsound.json
 Filename: debs/com.sahinkaa.ios6chargingsound_1.0_iphoneos-arm64e.deb
-Size: 27912
-MD5sum: d2c2cea89a5871c53b525cab55713a74
-SHA1: 331a28a241305373115b22ade7395c6a5950a5a0
-SHA256: 325bfdea437c9a0fb1f029d369d0371a8cfa74e1808df05c6e164d02c309da9f
-SHA512: 5809d9c77ed0b88f910c8c9e4fb6d7ac2e2d3c89dada66701de92a7ca7d7ab51d6a87028a0bef39649ffe182bc41d69ab6423895ec7b8682ec8ffee542fb07ad
+Size: 27920
+MD5sum: d62c2c7a9c234cd3e130838252bd1e96
+SHA1: 768e6bd9d9a645b5b173b69af4c5031827ae1216
+SHA256: 14541363d3c8c84b1af041ad037732cf0bdd811bd28a8363214575bde725bfeb
+SHA512: 40e42f803a47cbc27e743645403c70f09b669dc01681a9ab1ceecd5ac387b33d68ee16ea30aa9d427c95981d9e9fa7585e91b7c70ab615e91cc2b06b0422328a
 
 Package: com.sahinkaa.neverlowermusic16
 Name: Never Lower Music
@@ -213,16 +213,16 @@ Depends: firmware (>= 16.0), mobilesubstrate
 Architecture: iphoneos-arm64e
 Version: 1.0.1
 Installed-Size: 172
-Icon: https://sahinkaa.github.io/CydiaIcon.png
+Icon: https://sahinkaa.github.io/assets/icons/sileo/package.png
 Homepage: https://github.com/sahinkaa/NeverLowerMusic
 Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.neverlowermusic16.html
 SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.neverlowermusic16.json
 Filename: debs/com.sahinkaa.neverlowermusic16_1.0.1_iphoneos-arm64e.deb
-Size: 9954
-MD5sum: 63f7e7a0f9d4e30e5efe7f310e3f2c31
-SHA1: e31bf7945cfa08e882f37515de2a14554e3d8426
-SHA256: 3b70bd2f9f5c59c66fa79d6c19d611995a3c36ca5742c166b9a857162013357f
-SHA512: 685d3f49f02b12294f8494d1363b13d0e35f105f01c1add3702e3084f643b289ee6dfecd3bf50bc162084ade36670aebf3d2c0eabd1b5ca5356404cb462f8ae6
+Size: 9962
+MD5sum: 9150e9bec8c4a8ea5740564f5dd0fda2
+SHA1: ceb62c0c536aab56805ed214c155236f5912c06f
+SHA256: 0f595eadf7c66cf3bda154651653bb83816d447714cc2590068f31429239c60d
+SHA512: 6dbd2324b47c6bfc96c0c6f33a71498288adc7988ed39438d937d841f8f3045c15058272cbf9f326363145f37e0f3fa16c7da467a9d1d9d6ebd46770fda549ef
 
 Package: com.sahinkaa.nohomebar26
 Name: No Home Bar 26
@@ -234,16 +234,16 @@ Depends: firmware (>= 26.0), mobilesubstrate
 Architecture: iphoneos-arm64e
 Version: 1.0
 Installed-Size: 72
-Icon: https://sahinkaa.github.io/CydiaIcon.png
+Icon: https://sahinkaa.github.io/assets/icons/sileo/package.png
 Homepage: https://github.com/sahinkaa/NoHomeBar26
 Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.nohomebar26.html
 SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.nohomebar26.json
 Filename: debs/com.sahinkaa.nohomebar26_1.0_iphoneos-arm64e.deb
-Size: 4104
-MD5sum: d02d37aa8fb925435bb0078f16e8a390
-SHA1: 9c291d256f1b11438f25dd6160be0d1e28dfeafa
-SHA256: c921c461162987a79b8138a46c693cf21236b13aac85ca2efa4d23fa5780bed9
-SHA512: a341c8aabecfa83cca11497080621804739e51d50d6ba132f67e281c3b29abaa609aa670fc74112ba864295593ec8927e4e9c023c1974598f910e71c2779f76a
+Size: 4112
+MD5sum: 66297cba58f9fef7a41fa33d6d59b696
+SHA1: f475c43e6f0f30fefb254d2033a39a6c35ab2738
+SHA256: 23512b0e1633acce2f2e618cc8ee723ce89023f6d036c276c4cb4f5deebf7fa3
+SHA512: 299c4d9994631c3b2ff3697fcc812a2a25b2abb7c508833f120a2b2e528c89c2788d5e169b44eec4159ce1fa2319f670fa7b74bc9428545d83551ff227ef78c5
 
 Package: com.sahinkaa.noshutterscreenshotsounds
 Name: No Shutter & Screenshot Sounds
@@ -323,16 +323,16 @@ Replaces: com.noisyflake.velvet2, com.sahinkaa.velvet26plus
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Installed-Size: 660
-Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.velvetliquidglass.png
+Icon: https://sahinkaa.github.io/assets/icons/sileo/com.sahinkaa.velvetliquidglass.png
 Homepage: https://github.com/sahinkaa/VelvetLiquidGlass
 Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.velvetliquidglass.html
 SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.velvetliquidglass.json
 Filename: debs/com.sahinkaa.velvetliquidglass_1.0.0_iphoneos-arm64e.deb
-Size: 157766
-MD5sum: f6c3b02f7a7d2c0b0fd8789c9d2e0213
-SHA1: f2cff70f2f6ae14d3c55e883c25302f7b33c5866
-SHA256: fee59eba39fada5cada37eec45c478438cce0f07b5e3ddc1d95f0117b4d68e72
-SHA512: 84e19f305077dd83c90ed3215ecfaf59ebc0a07e6379d8806355109a0d60157b457966ff5fb5cee7648ae7e1bd943448eb18e18d6d76ef16815125cf0adf42c6
+Size: 157772
+MD5sum: 5c24e0f010f8828ba8c497a0e07fed86
+SHA1: e442299df4dfd1a99109e53e65cf8c9f934f30bb
+SHA256: f77e870d14711d9693265754000524d120510876a52d005e0dc33590d746bf0f
+SHA512: f7bb3f9df573aa40b2fdedb10d6d6834d52888ff0508949dd9048d196700ee0bc3fab8a846589ba19d4d08ea8a07432125f5ba8645ebbb58b636a33b54a9696f
 
 Package: com.sahinkaa.washarefix
 Name: WAShareFix
@@ -346,16 +346,16 @@ Conflicts: com.sahinkaa.whatsappsharefix
 Replaces: com.sahinkaa.whatsappsharefix
 Description: Fixes the WhatsApp share button opening WhatsApp Business when both apps are installed. Requires jailbroken iOS 15.0 or later.
 Author: sahinkaa
-Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.washarefix.png
+Icon: https://sahinkaa.github.io/assets/icons/sileo/com.sahinkaa.washarefix.png
 Homepage: https://github.com/sahinkaa/WAShareFix
 Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.washarefix.html
 SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.washarefix.json
 Filename: debs/washarefix-1.0-roothide.deb
-Size: 16970
-MD5sum: 5f1cd4a27f3bbf2a189f6de3c7a22e40
-SHA1: 19f3656dc24b7ad586763976209e4280bdaff1bc
-SHA256: 87df5e40c4543495b08f39d5ee106f121307a876e48baa8a8089bd951efc8b56
-SHA512: 0060cd5c7ab91fedc1543c88dc97239c83c6c96d923c4ef35738491d2ca0056e1764d5d0c1fd382482ee7b22bacde08c5601855d243e8122a459f6068afe6deb
+Size: 16974
+MD5sum: 7773923cfd7a214c82cc3856d1a42169
+SHA1: 263b261f2d00e6587b0a2d9c5077656d90194d9d
+SHA256: 2efbfe65d8a6d4cc178f1d9c5f9f5d42498df586cfeac0667eae1713a35b3608
+SHA512: eebf641d16a567fc51d2e4b62db13048caecce61738c44e71d268b90704a3fd813ae22397eb9ec27d83e2b67851ba9b92e50538506bcf1bec616cd6fdec78be1
 
 Package: com.sahinkaa.wifirssienabler
 Name: WiFi RSSI Enabler
@@ -388,16 +388,16 @@ Maintainer: Airbnb Dark Mode
 Depends: firmware (>= 17.0)
 Description: Adds dark mode to the Airbnb app, including the launch screen, listings, messages, hosting calendar and reservation details. Built and tested with Airbnb 26.48. It may also work with earlier versions of the Airbnb app. Requires jailbroken iOS 17.0 or later.
 Author: sahinkaa
-Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.airbnbdarkmode.png
+Icon: https://sahinkaa.github.io/assets/icons/sileo/com.sahinkaa.airbnbdarkmode.png
 Homepage: https://github.com/sahinkaa/AirbnbDarkMode
 Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.airbnbdarkmode.html
 SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.airbnbdarkmode.json
 Filename: debs/com.sahinkaa.airbnbdarkmode_1.0.1_iphoneos-arm64.deb
-Size: 341990
-MD5sum: 0cf346260a8a37d78bc9177e1d8b4017
-SHA1: 01542142a42101f3399ee09b7937484b48950030
-SHA256: 77a601c6fc407e871e37b6fe5c8ce1d779ba5a8ad1f964c101ce0c33162ccf4f
-SHA512: e335ed6edbe4f0e1907e59fcb31329c5ef864617672ce82dab31b194ed67f98b9af369455c43f4373aab7c440ce41d3f56bcd990f9589e415b8884fc0cae8a6c
+Size: 341996
+MD5sum: efe94246528bb85ca0f87d26827b4f6e
+SHA1: 476d09f90d632f7206e1cabca02a9449a1689586
+SHA256: 0f303a5a14b1eee36ef5b80337f4e855fb816e211dba680cf4b804f1e48df7a9
+SHA512: e1808fe18e0d3824db4fdae05e44f04808b70e5d50f3aed99cd8560e017e428bb18032eae42c8fdd2fd31400c95ef84557525143d3ca7d3f255e49f931191253
 
 Package: com.sahinkaa.apnhistory
 Name: ApnHistory Remade
@@ -455,16 +455,16 @@ Replaces: net.tateu.askbeforecallingtoo, net.tateu.askbeforecallingtoo11, net.ta
 Architecture: iphoneos-arm64
 Version: 1.0
 Installed-Size: 540
-Icon: https://sahinkaa.github.io/CydiaIcon.png
+Icon: https://sahinkaa.github.io/assets/icons/sileo/package.png
 Homepage: https://github.com/sahinkaa/AskBeforeCallingToo26
 Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.askbeforecallingtoo26.html
 SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.askbeforecallingtoo26.json
 Filename: debs/com.sahinkaa.askbeforecallingtoo26_1.0_iphoneos-arm64.deb
-Size: 63340
-MD5sum: ac97bb2c09dc453071a7fea4a71e75e2
-SHA1: 1f82b597341ecb1640ea405bba784066f7d154ff
-SHA256: e07cb22b66c99f392f7d8380805ed42b01aa8cddcdc4f7098b52a100ad300d17
-SHA512: f511aeeed89a1d5a327dc5723f6a8d26c6c379af3faa7f090e83f87f8e0d9c12cf69eb416d629614b087cc4f6364a01d8e95cd2be81d4208aefa59f646c17e7e
+Size: 63348
+MD5sum: 7724dacc23973d3fca565e4ebcc3f4dd
+SHA1: 64871907b214cc1e5087ba44b70d477283df9f1d
+SHA256: a405368485d1ad43c5cd6e80ba3b9fca13399e55d765febb9f804357c39c96b0
+SHA512: d0572f8225a4ef3196b198fdbfc14d627ee16b3bc46355780c2e10495bcd331b0257dbee1453cd7e3a3c2a32ef113a46db306bddc38d511f9b968ba7c40614c8
 
 Package: com.sahinkaa.blockalphanumericsenders
 Name: Block Alphanumeric Senders
@@ -527,16 +527,16 @@ Conflicts: com.sahinkaa.cleancc26
 Architecture: iphoneos-arm64
 Version: 1.0.1
 Installed-Size: 708
-Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.ccflex.png
+Icon: https://sahinkaa.github.io/assets/icons/sileo/com.sahinkaa.ccflex.png
 Homepage: https://github.com/sahinkaa/CCFlex
 Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.ccflex.html
 SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.ccflex.json
 Filename: debs/com.sahinkaa.ccflex_1.0.1_iphoneos-arm64.deb
-Size: 188620
-MD5sum: 44905c5fdbcb7fdc2f0d191a7ba91305
-SHA1: 3d64d80d3443b6451a01a1d493b6dd78d21e8e31
-SHA256: 3efa625b5edb46f2800961e6651fef02441bd490a12bb854df4c21f964c9d54c
-SHA512: 32f3e941b1fff813335cd8d704580742953e29e15bfbf388ca14cc3743c861d8b4dcd620cd6e42dbc090bec515f1dadba95e82c9f18c576ba535bdb3abb43fea
+Size: 188624
+MD5sum: 457a894eba664b6fbac8aba385ae7a67
+SHA1: 29d1762e45f6f14babfd7c05912dd73c562c2f47
+SHA256: a85ae9f157ffa695c3ebc13328cd459174d76b78b8902f032706da2fb525bcb6
+SHA512: d3456ec4643567d2827702fa8f59b8fe2291fde74f43ade3e7880f679128305a4b98bc36973061e4b833d00a9f208f9ce4a53836f8905d9458a354ce9bf5ab99
 
 Package: com.sahinkaa.clearcharge
 Name: Clear Charge
@@ -569,16 +569,16 @@ Depends: firmware (>= 15.0), mobilesubstrate
 Architecture: iphoneos-arm64
 Version: 1.0
 Installed-Size: 216
-Icon: https://sahinkaa.github.io/CydiaIcon.png
+Icon: https://sahinkaa.github.io/assets/icons/sileo/package.png
 Homepage: https://github.com/sahinkaa/iOS6ChargingSound
 Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.ios6chargingsound.html
 SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.ios6chargingsound.json
 Filename: debs/com.sahinkaa.ios6chargingsound_1.0_iphoneos-arm64.deb
-Size: 27894
-MD5sum: 09a3c4fd4263918569400b6a2dcd5605
-SHA1: 4fff659574367fe2bc81326d63ea5a546accf54e
-SHA256: ff7d04cd9414efe015bad1eedcd91eaaca6cd6a1bb03ad01acced7f1e4a6c24c
-SHA512: a32d4402b7b2163bc86e0657b6cd8045587e3404423fcb4bf666ace15f0b8871e39bfeffa4eca30dabcba1b6fbf517ecf3c88d5f809ac96f31f5e09830fe58b1
+Size: 27904
+MD5sum: 505bc05c2ff206437b59de942b01da1b
+SHA1: be332d62cda2ebdf1eb7915c92763f2fa8ded105
+SHA256: 8d856631bcc1c122621d28d11d20e65576e7759cb18b54d646c48bf07890e4f4
+SHA512: d11d53afc7545d54083bd0a73d540ce9cd2c5479c3de5f753413d22e5b0d139f8a254973a811c7a808de1925f12f5de587327b308b9786965fc7553c6989a551
 
 Package: com.sahinkaa.neverlowermusic16
 Name: Never Lower Music
@@ -591,16 +591,16 @@ Depends: firmware (>= 16.0), mobilesubstrate
 Architecture: iphoneos-arm64
 Version: 1.0.1
 Installed-Size: 172
-Icon: https://sahinkaa.github.io/CydiaIcon.png
+Icon: https://sahinkaa.github.io/assets/icons/sileo/package.png
 Homepage: https://github.com/sahinkaa/NeverLowerMusic
 Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.neverlowermusic16.html
 SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.neverlowermusic16.json
 Filename: debs/com.sahinkaa.neverlowermusic16_1.0.1_iphoneos-arm64.deb
-Size: 9998
-MD5sum: e197eae28a6ac79cb6c58dfb6e61c64a
-SHA1: b6b69ed85cec016ccaa0eb34f47a43b8fcb0fdf3
-SHA256: babe6d802098ffcbee7a9945038b009b650a459067312b51b17cf9399fa4858f
-SHA512: 93bf2d550523e750327fd5478ad7bcfb3ad2c49ad69aad89ce24376846a67ab54ddeec7a0fe14572848c32e6cb8307e1cfd6e3a3bd9f6dd793397fc8bf3620f3
+Size: 10008
+MD5sum: 11dae3ab702103f0bd62f6e68fe53f82
+SHA1: a7d623c3145d0702c7b895329a7f4236075ea18d
+SHA256: 0a7ccad033991702eb874d7f6ec74ebd763b1a45fcffa5d11e1ec0568c4dee43
+SHA512: afec7247e6d706cfd54db8f1094cdd77cd2e6e0dc39e59ea4bcf173643eb68e833b1ad0e39e746517a1f436b6ef1774bdc88220b79d20794831b01c8f9e10a67
 
 Package: com.sahinkaa.nohomebar26
 Name: No Home Bar 26
@@ -612,16 +612,16 @@ Depends: firmware (>= 26.0), mobilesubstrate
 Architecture: iphoneos-arm64
 Version: 1.0
 Installed-Size: 168
-Icon: https://sahinkaa.github.io/CydiaIcon.png
+Icon: https://sahinkaa.github.io/assets/icons/sileo/package.png
 Homepage: https://github.com/sahinkaa/NoHomeBar26
 Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.nohomebar26.html
 SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.nohomebar26.json
 Filename: debs/com.sahinkaa.nohomebar26_1.0_iphoneos-arm64.deb
-Size: 5190
-MD5sum: 614f044ef1cd37dc4cab67a018d4f265
-SHA1: 4378206cf1d2e64f460c1a2a53181b0cbf80b4f3
-SHA256: ddf26ae5bc21dbbb708a2e8e68e950ad924aecc0ffa80424c5a02a0d7b0b9188
-SHA512: 0bb48be4b71e35f86121af3c3ffd4de8e1e8490c6ba27358e7c3353aadd7256a507df41f1eef7beaa9b5e03a897af1006a41b646ec7a3fe7e633562699e51eb8
+Size: 5200
+MD5sum: afd5e5979d705429e1199cff03722b70
+SHA1: 4ca07aab4956b8bdc9a14a6faf16a421a6b831a9
+SHA256: adfd92e4bb19c7b6c973dbce5f867c6307780e00e182c882fb9d28f0686756ef
+SHA512: 56a15a444178090de108bd99dbd78a747f783b0c75b82289cefecadeeb0bfb0b69c7281b2a3c5118b8662f2b3512cb669073697aed187665c375603bafcb2c82
 
 Package: com.sahinkaa.noshutterscreenshotsounds
 Name: No Shutter & Screenshot Sounds
@@ -678,16 +678,16 @@ Installed-Size: 1
 Maintainer: sahinkaa
 Author: sahinkaa
 Description: Compatibility fix for System Info on iOS 16. Disables System Info's legacy Display & Brightness integration while keeping the rest of System Info enabled.
-Icon: https://sahinkaa.github.io/CydiaIcon.png
+Icon: https://sahinkaa.github.io/assets/icons/sileo/package.png
 Homepage: https://github.com/sahinkaa/SystemInfoDisplayFix
 Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.systeminfodisplayfix.html
 SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.systeminfodisplayfix.json
 Filename: debs/com.sahinkaa.systeminfodisplayfix_1.0.3_iphoneos-arm64.deb
-Size: 3212
-MD5sum: 19d454d83f131cac653045ed8e7887ff
-SHA1: dc1b959ead6086e6a25a2fefa7bcb180be2217a6
-SHA256: 5e1f4b11f001e1fa3cf3d76cc725cb1a6c14228ff61a4e492a8cdeeec267ede2
-SHA512: f7b68d37f35ccd62116556838b72e862cdefa8212b9291826fdde926fe53055abbcc25f98c4437996f97e9d42bd2befde203efb2164fecc50e9f69a2b664fe4f
+Size: 3220
+MD5sum: c7db98c4565c42325c66f51686cb8a48
+SHA1: 2098525531c7b0c50060e924fa5a3a6f5b0262ce
+SHA256: cd1879ce05e1ead9f9ee920eb212fb24f9a3136d2343325a55eb00b22ca87af2
+SHA512: b8d4fa147138a079e6dcec98fcc19056500fd7f4d6b8abe290fd1a28b80b8ec6931470111d17316205e70b9341ba3c881e9ec44b61eae8fd09c2d0bdcce43afe
 
 Package: com.sahinkaa.tinge26
 Name: Tinge 26
@@ -724,16 +724,16 @@ Replaces: com.noisyflake.velvet2, com.sahinkaa.velvet26plus
 Architecture: iphoneos-arm64
 Version: 1.0.0
 Installed-Size: 1236
-Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.velvetliquidglass.png
+Icon: https://sahinkaa.github.io/assets/icons/sileo/com.sahinkaa.velvetliquidglass.png
 Homepage: https://github.com/sahinkaa/VelvetLiquidGlass
 Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.velvetliquidglass.html
 SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.velvetliquidglass.json
 Filename: debs/com.sahinkaa.velvetliquidglass_1.0.0_iphoneos-arm64.deb
-Size: 222512
-MD5sum: bc3a60687bfbb067755364132190c989
-SHA1: 52bed227af6ff36e79dee0d9d1962eca4eec14d0
-SHA256: 12867e6bcb63c771ec45f3671991dad5782de730a7d85718f2d850d1ac2ec549
-SHA512: ddbf0386aecaa7f452b6e33351d0d191823996bc369b027cf3a1d96b506d507361d61fb476df8374bd8fded28a29f5931d2ae3f6215ff883b3b16159ebddc7aa
+Size: 222518
+MD5sum: 130923f07e9cefd528fa46483177a6bb
+SHA1: 01bbc7d54665cc9d561f01527750a77068e08b71
+SHA256: a45ce3f0e21b921bd4bf1c2449b16c4b8fb895c3a85f790cadc687e218106dfc
+SHA512: 2d2b1ffdf22dc67be6c08cc1dba616af11da92c935f0e1c6a21544dfa592aba1e23d74909bd590a85b2759e63b7e64f10452721e3d633ec1c528a8cbb3faffa7
 
 Package: com.sahinkaa.washarefix
 Name: WAShareFix
@@ -747,16 +747,16 @@ Conflicts: com.sahinkaa.whatsappsharefix
 Replaces: com.sahinkaa.whatsappsharefix
 Description: Fixes the WhatsApp share button opening WhatsApp Business when both apps are installed. Requires jailbroken iOS 15.0 or later.
 Author: sahinkaa
-Icon: https://sahinkaa.github.io/assets/icons/com.sahinkaa.washarefix.png
+Icon: https://sahinkaa.github.io/assets/icons/sileo/com.sahinkaa.washarefix.png
 Homepage: https://github.com/sahinkaa/WAShareFix
 Depiction: https://sahinkaa.github.io/depictions/com.sahinkaa.washarefix.html
 SileoDepiction: https://sahinkaa.github.io/depictions/com.sahinkaa.washarefix.json
 Filename: debs/washarefix-1.0-rootless.deb
-Size: 17070
-MD5sum: 56120a72cd3eb5ffaf627754afb17411
-SHA1: 67ed25c030615457ee81e61a2ee705b5b3bb1a25
-SHA256: b14057055645c6fca134422f27b37116b911d180066d4cf13b6ca7b7f26f34df
-SHA512: 525b9ce120fd17c5a94e3a87e5445db59a16e3b5aaf544a3c97456ab650bc33cfc359604a447c100af997acc4497df0245fd61710b00e1163c99b1ed676de646
+Size: 17074
+MD5sum: 3b478adaad942effc3b7aec8bd43b922
+SHA1: a443297b9675f9a40f6dc6857b1ffbea38be56e2
+SHA256: b9238409673f97a550db04470f0267f9de4d97c63e4b715930bea2cffb47ec70
+SHA512: a92be5a97094c77a34f272f0362fb6e8106d7af60f8b465f000852bd6ae167775010565c62e6c667845e28eeb5da5f68df195c50a6a564eeb8a600ecfd6857d8
 
 Package: com.sahinkaa.wifirssienabler
 Name: WiFi RSSI Enabler

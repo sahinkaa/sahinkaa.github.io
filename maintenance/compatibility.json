@@ -1,5 +1,6 @@
 {
   "AskBeforeCallingToo26": {
+    "icon": "assets/icons/sileo/package.png",
     "ios": "iOS 26",
     "compatibility": "Requires iOS 26. Tested on iPhone 11 Pro Max, iOS 26.0.1, Dopamine 3 RootHide."
   },
@@ -88,6 +89,7 @@
     ]
   },
   "NeverLowerMusic": {
+    "icon": "assets/icons/sileo/package.png",
     "ios": "iOS 16.0 and later",
     "compatibility": "Installable on iOS 16.0 and later. Tested on iPhone 8 Plus with iOS 16.6 and Dopamine RootHide using the earlier converted package. The native build was tested on iPhone 11 Pro Max with iOS 26.0.1 and Dopamine 3 RootHide.",
     "author": "Rishanan \u2022 sahinkaa",
@@ -104,6 +106,7 @@
     "description": "Prevents notification sounds from lowering now-playing audio. During playback, notification volume follows media volume.\n Tested on iPhone 8 Plus (iOS 16.6, Dopamine RootHide via conversion) and iPhone 11 Pro Max (iOS 26.0.1, Dopamine 3 RootHide)."
   },
   "NoHomeBar26": {
+    "icon": "assets/icons/sileo/package.png",
     "ios": "iOS 26",
     "compatibility": "Targets iOS 26. Other iOS versions are not claimed compatible."
   },
@@ -112,6 +115,7 @@
     "compatibility": "Targets iOS 15-26. Tested on iOS 16 rootless and iPhone 11 Pro Max, iOS 26.0.1, Dopamine 3 RootHide. Other versions in the range have not been individually tested."
   },
   "SystemInfoDisplayFix": {
+    "icon": "assets/icons/sileo/package.png",
     "ios": "iOS 16",
     "compatibility": "iOS / iPadOS 16.x only. Requires the specific compatible System Info binary described in the GitHub README. Rootless package; RootHide requires conversion. No native RootHide release."
   },
@@ -171,6 +175,7 @@
     "screenshotMaxWidth": 240
   },
   "VelvetLiquidGlass": {
+    "icon": "assets/icons/sileo/com.sahinkaa.velvetliquidglass.png",
     "ios": "iOS 26",
     "compatibility": "Requires iOS 26. Tested only on iPhone 11 Pro Max, iOS 26.0.1, Dopamine 3 RootHide. Rootless and other devices have not been independently device-tested.",
     "screenshots": [
@@ -189,6 +194,7 @@
     ]
   },
   "CCFlex": {
+    "icon": "assets/icons/sileo/com.sahinkaa.ccflex.png",
     "ios": "iOS 26",
     "compatibility": "Requires jailbroken iOS 26. Choose the Rootless or native RootHide build for your jailbreak. iOS 27 support may be possible once a compatible jailbreak is available and CCFlex can be tested.",
     "screenshots": [
@@ -234,6 +240,7 @@
     ]
   },
   "iOS6ChargingSound": {
+    "icon": "assets/icons/sileo/package.png",
     "ios": "iOS 15 and later",
     "compatibility": "Targets jailbroken iOS 15 and later on Rootless and native RootHide."
   },
@@ -401,7 +408,7 @@
   "AirbnbDarkMode": {
     "ios": "iOS 17.0 and later",
     "compatibility": "Requires jailbroken iOS 17.0 or later. Tested on iOS 26.0.1 with RootHide. Airbnb 26.48 requires iOS 18.0 or later. Older Airbnb builds on iOS 17 and the rootless package are untested on device.",
-    "icon": "assets/icons/com.sahinkaa.airbnbdarkmode.png",
+    "icon": "assets/icons/sileo/com.sahinkaa.airbnbdarkmode.png",
     "detailIcon": "assets/icons/com.sahinkaa.airbnbdarkmode.png",
     "author": "sahinkaa",
     "description": "Adds dark mode to the Airbnb app, including the launch screen, listings, messages, hosting calendar and reservation details. Built and tested with Airbnb 26.48. It may also work with earlier versions of the Airbnb app. Requires jailbroken iOS 17.0 or later.",
@@ -425,7 +432,7 @@
     "name": "WAShareFix",
     "ios": "iOS 15.0 and later",
     "compatibility": "Requires jailbroken iOS 15.0 or later. Tested on iOS 26.0.1 with RootHide. The rootless build passed local checks.",
-    "icon": "assets/icons/com.sahinkaa.washarefix.png",
+    "icon": "assets/icons/sileo/com.sahinkaa.washarefix.png",
     "author": "sahinkaa",
     "description": "Fixes the WhatsApp share button opening WhatsApp Business when both apps are installed. Requires jailbroken iOS 15.0 or later.",
     "displayDescription": "Fixes the WhatsApp share button opening WhatsApp Business when both apps are installed."
